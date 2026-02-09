@@ -1,0 +1,31 @@
+id	age	sex	chess_level	glasses
+01	27	male	sometimes	no
+02	30	male	sometimes	yes
+03	54	male	Past expert	no
+04	67	male	Beginner	yes
+05	27	female	Basic	yes
+06	49	female	sometimes	no
+07	36	male	beginner	yes
+08	23	female	sometimes	no
+09	25	female	sometimes	no
+10	24	male	sometimes	no
+11	25	male	Active in past	yes
+12	46	male	beginner	no
+13	22	female	beginner	no
+14	27	male	beginner	no
+15	26	male	sometimes	no
+16	21	male	beginner	no
+17	22	male	active player	no
+18	22	male	beginner	no
+19	27	female	Basic	yes
+20	23	male	Active	no
+21	26	male	Active (expert)	no
+22	22	male	sometimes	no
+23	22	female	beginner	no
+24	22	male	Active (expert)	yes
+25	24	male	recently-active	no
+26	36	male	expert	no
+27	23	male	Active	no
+28	25	male	beginner	no
+29	25	male	active past	no
+30	28	male	active	no

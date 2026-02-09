@@ -1,0 +1,9 @@
+_*
+extracted_data
+!extracted_data/.gitkeep
+
+classification_data
+!classification_data/.gitkeep
+
+figures
+figures/.gitkeep
